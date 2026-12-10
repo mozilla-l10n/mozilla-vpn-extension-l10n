@@ -24,7 +24,7 @@
     "description": "Title for a dialog where users can set the location for a website."
   },
   "selectWebsiteLocation": {
-    "message": "Vyberte umiestnenie webovej stránky",
+    "message": "Vyberte lokalitu pre webovú stránku",
     "description": "Button label."
   },
   "titlePageSettings": {
@@ -183,7 +183,7 @@
     "description": "Button label."
   },
   "removeCustomLocation": {
-    "message": "Odstrániť vlastné umiestnenie",
+    "message": "Odstrániť vlastnú lokalitu",
     "description": "Button label."
   },
   "websiteProtection": {
